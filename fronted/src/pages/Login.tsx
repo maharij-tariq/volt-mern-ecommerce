@@ -4,12 +4,6 @@ import { useNavigate } from "react-router";
 import axios from "axios";
 import { useEffect } from "react";
 import { useRef } from "react";
-interface UserType {
-  email: string;
-  id: string;
-  name: string;
-  role: string;
-}
 
 
 export function Login() {

@@ -33,7 +33,6 @@ interface OrderType {
 }
 export const MyOrder = () => {
   const [orders, setOrder] = useState<OrderType[]>([]);
-  const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const userId = localStorage.getItem("userId");
   useEffect(() => {

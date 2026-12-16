@@ -23,7 +23,7 @@ interface CartType {
 const CheckOut = () => {
   const navigate = useNavigate();
   const userId = localStorage.getItem("userId");
-  const [address, setAddress] = useState<any>(null);
+const [address, setAddress] = useState<AddressType | null>(null);
   const [cart, setCart] = useState<CartType>({
     items: [],
   });

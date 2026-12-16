@@ -69,14 +69,6 @@ const total = cart.items.reduce(
   0
 );
 
-// Total quantity
-const totalCount = cart.items.reduce(
-  (sum: number, item: any) => sum + item.quantity,
-  0,
-  
-);
-
-;
   return (
     <div className="min-h-screen bg-gray-100 px-4 py-10 flex flex-col jsutify-center items-center">
       <h1 className="text-3xl font-bold text-gray-800 mb-8 text-center">

@@ -23,6 +23,7 @@ export function Signup() {
     e.preventDefault();
     try {
       const response = await api.post("/signup", form);
+      setSuccess(true);
       setMesg(response.data.message);
       setForm({
         name:'',

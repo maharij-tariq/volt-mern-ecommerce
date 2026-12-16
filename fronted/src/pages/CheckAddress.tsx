@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import {useState } from "react";
 import api from "../api/axios";
 import { useNavigate } from "react-router";
 export const CheckAddress = () => {
