@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { ShoppingCart } from "lucide-react";
-import api from "../api/axios";
 
 export const Navbar = () => {
   const navigate = useNavigate();
