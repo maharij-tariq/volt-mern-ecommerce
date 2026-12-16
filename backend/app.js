@@ -16,12 +16,16 @@ dotenv.config();
 
 const app = express();
 
-app.use(
-  cors({
-    origin: process.env.FRONTEND_URL || "http://localhost:5173",
-    credentials: true,
-  })
-);
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://volt-mern-ecommerce.vercel.app",
+  "https://volt-mern-ecommerce-4j400hjx6-maharij.vercel.app"
+];
+
+app.use(cors({
+  origin: allowedOrigins,
+  credentials: true,
+}));
 
 app.use(cookieParser());
 app.use(express.json());
